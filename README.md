@@ -21,6 +21,7 @@ A series of small, single-purpose iOS apps I built to learn and to use:
 - [tenki-check](https://github.com/kyujian0101-star/tenki-check) — weather app using the Open-Meteo API
 - [shushi-memo](https://github.com/kyujian0101-star/shushi-memo) — income / expense tracker with charts
 - [reaction-race](https://github.com/kyujian0101-star/reaction-race) — reaction-time mini game
+- [device-check](https://github.com/kyujian0101-star/device-check) — on-device iPhone diagnostics checklist
 
 ## Links
 
