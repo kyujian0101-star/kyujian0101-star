@@ -9,6 +9,19 @@ University student and independent developer. I build small, practical tools —
 - **VolumeTorchCamera** — a personal iOS camera tool: start/stop recording with the volume buttons, momentary torch while holding volume-down, 4K 120fps silent recording.
 - Writing & experiments — I publish practical notes on AI-assisted development and content workflows.
 
+## Small iOS apps (SwiftUI)
+
+A series of small, single-purpose iOS apps I built to learn and to use:
+
+- [shimekiri-count](https://github.com/kyujian0101-star/shimekiri-count) — deadline countdown with notifications
+- [flash-cards](https://github.com/kyujian0101-star/flash-cards) — flashcard study app
+- [focus-timer](https://github.com/kyujian0101-star/focus-timer) — Pomodoro timer with a study log
+- [credit-gpa](https://github.com/kyujian0101-star/credit-gpa) — credit & GPA tracker
+- [g-logger](https://github.com/kyujian0101-star/g-logger) — CoreMotion acceleration logger with CSV export
+- [tenki-check](https://github.com/kyujian0101-star/tenki-check) — weather app using the Open-Meteo API
+- [shushi-memo](https://github.com/kyujian0101-star/shushi-memo) — income / expense tracker with charts
+- [reaction-race](https://github.com/kyujian0101-star/reaction-race) — reaction-time mini game
+
 ## Links
 
 - 📝 note (articles, in Japanese): https://note.com/kyujian0101
